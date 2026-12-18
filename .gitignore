@@ -1,0 +1,5 @@
+.DS_Store
+*.bak*
+.env
+config.json
+mcp_config.json

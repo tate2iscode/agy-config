@@ -1,0 +1,8 @@
+# External skills installed globally via `npx -y skills add <spec> -g -y`
+Graphify-Labs/graphify@graphify
+Leonxlnx/taste-skill@design-taste-frontend
+anthropics/skills@frontend-design
+pbakaus/impeccable@impeccable
+microsoft/vscode@memory-leak-audit
+mcollina/skills@node
+vercel-labs/agent-skills@web-design-guidelines
